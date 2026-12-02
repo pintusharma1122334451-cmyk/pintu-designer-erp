@@ -1,0 +1,188 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pintu Sharma Designer Hisab</title>
+<style>
+:root{--ink:#17152b;--muted:#73758d;--line:#e5e4f0;--bg:#f2f1fb;--purple:#6424c9;--purple2:#eee6ff;--gold:#f4c536}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",Arial,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}
+header{background:linear-gradient(110deg,#180b3e 0%,#48118d 52%,#1d0b48 100%);color:#fff;padding:15px max(20px,calc((100% - 1500px)/2));display:flex;align-items:center;gap:17px;min-height:112px;position:relative;overflow:hidden;border-bottom:4px solid #e7bc31}
+header:after{content:"";position:absolute;right:-40px;top:-95px;width:390px;height:220px;border:3px solid #e6bd34;border-left:0;border-radius:50%;transform:rotate(-12deg);opacity:.85}
+.logo{width:112px;height:82px;display:grid;place-items:center;flex:none;position:relative;z-index:1}.logo svg{width:108px;height:78px}
+.brand{position:relative;z-index:1}.brand h1{font-size:clamp(21px,2.5vw,35px);margin:0;letter-spacing:.2px}.brand h1 span{color:#ffd43f}.brand p{font-size:15px;margin:2px 0 0;color:#f5efff;font-weight:600}
+.tagline{margin-left:22px;padding-left:25px;border-left:1px solid #cbb5ee;color:#fff;font-size:15px;position:relative;z-index:1}.contact{margin-left:auto;text-align:right;color:#f7efff;font-size:13px;position:relative;z-index:1;background:#ffffff12;border:1px solid #ffffff35;padding:10px 15px;border-radius:13px}
+main{max-width:1500px;margin:25px auto;padding:0 24px}h2{font-size:25px;margin:0}.intro{color:var(--muted);margin:4px 0 20px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 5px 18px #2c1b6410}.stat{padding:20px 22px;min-height:130px;position:relative;overflow:hidden}.stat small{color:#34324a;font-size:15px;font-weight:700}.stat strong{display:block;font-size:35px;margin-top:5px;letter-spacing:-.7px}.stat:nth-child(1){background:linear-gradient(120deg,#e6f4ff,#d7eaff)}.stat:nth-child(2){background:linear-gradient(120deg,#f3eaff,#e9ddff)}.stat:nth-child(3){background:linear-gradient(120deg,#e5f9eb,#d5f6df)}.stat:nth-child(4){background:linear-gradient(120deg,#fff0f5,#ffe0ec)}
+.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.btn{border:0;border-radius:10px;padding:12px 15px;background:linear-gradient(120deg,#782be0,#4b1caa);color:white;font-weight:700}.btn.soft{background:#eee7ff;color:#5420b3;border:1px solid #d7c7ff}.btn.gray{background:#f0f1f7;color:#4c4c66}.btn.red{background:#fff0f1;color:#c64e5c}.btn.sm{padding:7px 10px;font-size:12px}
+.quick{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 5px 18px #2c1b6410}.quick h3{font-size:20px;margin:0 0 14px}.quickgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.quicktile{border:1px solid #ded9ed;border-radius:13px;padding:16px 10px;text-align:center;background:linear-gradient(180deg,#fff,#faf9ff);min-height:112px;color:#26144d;font-weight:700}.quicktile .ico{display:block;font-size:29px;color:#6c28d1;margin-bottom:5px}.quicktile small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
+.contentgrid{display:grid;grid-template-columns:minmax(300px,.9fr) minmax(400px,1.1fr);gap:16px;align-items:start}.panel{padding:18px;margin-top:16px}.panel h3{margin:0 0 12px;font-size:18px}.searchrow{display:flex;gap:8px}.searchrow input{flex:1}
+input,textarea{width:100%;border:1px solid #d7d4e8;border-radius:9px;padding:11px;background:white;color:var(--ink);outline:none}input:focus,textarea:focus{border-color:#8b65e1;box-shadow:0 0 0 3px #6424c91a}.hint{font-size:12px;color:var(--muted);margin:8px 0}
+.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);font-size:12px}th{color:#37324d;font-weight:700;background:#f2effb}tr:last-child td{border-bottom:0}.empty{text-align:center;color:var(--muted);padding:22px}.thumb{width:46px;height:42px;object-fit:cover;border-radius:6px;vertical-align:middle;border:1px solid var(--line)}
+.modalback{display:none;position:fixed;inset:0;background:#18102e99;z-index:5;align-items:center;justify-content:center;padding:15px}.modalback.show{display:flex}.modal{background:#fff;border-radius:16px;padding:21px;width:min(650px,100%);max-height:92vh;overflow:auto;box-shadow:0 20px 60px #10182b35}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.modalhead h3{margin:0;font-size:18px}.close{border:0;background:#f0f1f5;border-radius:8px;padding:7px 10px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:12px;color:#626d82;font-weight:650;margin-bottom:5px}.full{grid-column:1/-1}.work{border:1px solid var(--line);border-radius:11px;padding:13px;margin:12px 0;background:#fcfcff}.worktop{display:flex;align-items:center;justify-content:space-between;font-weight:700;margin-bottom:10px}.preview{max-width:100%;max-height:130px;object-fit:contain;margin-top:8px;border-radius:8px;border:1px solid var(--line)}.modalactions{display:flex;justify-content:flex-end;gap:8px;margin-top:17px}
+.calc-display{width:100%;font-size:27px;text-align:right;font-weight:700;padding:15px;margin-bottom:12px;background:#f7f4ff}
+.area-calc{background:#f8f6ff;border:1px solid #e2d9f5;border-radius:12px;padding:13px;margin-bottom:15px}
+.area-calc h4{margin:0 0 10px;font-size:14px;color:#39216d}
+.area-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.area-grid label{display:block;font-size:11px;color:#68627a;font-weight:700;margin-bottom:5px}
+.area-grid input{width:100%;min-width:0;padding:10px 8px;border:1px solid #d9d2e8;border-radius:8px;background:white}
+.area-result{margin-top:10px;background:#fff;border-radius:9px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.size-row{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:7px;align-items:end;padding:10px;background:#fff;border:1px solid #e7e0f4;border-radius:10px;margin:8px 0}
+.size-row label{display:block;font-size:10px;color:#68627a;font-weight:700;margin-bottom:4px}
+.size-row input{min-width:0;width:100%;padding:9px 7px;font-size:13px}
+.size-row .row-total{font-size:13px;font-weight:750;color:#5420b3;white-space:nowrap;padding:9px 2px}
+.size-row .remove-row{border:0;border-radius:7px;background:#fff0f1;color:#c64e5c;padding:8px 9px}
+.grand-total{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;padding:12px;background:#fff;border-radius:10px}
+.grand-total strong{font-size:23px;color:#5420b3}
+@media(max-width:560px){.size-row{grid-template-columns:repeat(2,minmax(0,1fr))}.size-row .row-total{grid-column:1/-1}.size-row .remove-row{justify-self:end}}
+
+.area-result strong{font-size:21px;color:#5420b3}
+@media(max-width:560px){.area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.calc-key{border:1px solid #e3dcef;border-radius:10px;padding:14px 5px;background:#faf9ff;color:#30234b;font-size:19px;font-weight:700}
+.calc-key.op{background:#eee7ff;color:#5923b8}.calc-key.equal{background:linear-gradient(120deg,#782be0,#4b1caa);color:white}.calc-key.clear{background:#fff0f1;color:#c64e5c}
+
+.footer{background:#fff;border:1px solid var(--line);border-radius:15px;margin:22px 0;padding:14px 18px;text-align:center;color:#4e4b68;font-size:12px;box-shadow:0 4px 14px #2c1b640c}
+@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.contentgrid{grid-template-columns:1fr}.tagline{display:none}.contact{font-size:11px}}
+@media(max-width:560px){header{padding:12px;min-height:90px}.logo{width:65px;height:58px}.logo svg{width:65px;height:55px}.brand h1{font-size:19px}.brand p{font-size:12px}.contact{display:none}main{padding:0 12px;margin:17px auto}.stats{gap:8px}.stat{padding:13px;min-height:100px}.stat strong{font-size:27px}.actions{grid-template-columns:1fr 1fr}.quickgrid{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.searchrow{flex-direction:column}}
+</style></head><body>
+<header>
+ <div class="logo" aria-label="Pintu Sharma PS logo"><svg viewBox="0 0 120 90" role="img" aria-label="PS">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3b0"/><stop offset=".55" stop-color="#f7ca36"/><stop offset="1" stop-color="#d99b19"/></linearGradient></defs>
+ <path d="M10 68Q8 15 52 10Q91 5 102 40Q109 70 78 77Q46 88 12 75" fill="none" stroke="url(#g)" stroke-width="4"/>
+ <path d="M24 66V25H47Q66 25 66 42Q66 58 47 58H24" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M91 27Q77 17 68 29Q62 38 75 45L88 52Q99 59 89 68Q79 77 66 67" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+ </svg></div>
+ <div class="brand"><h1>Pintu <span>Sharma</span></h1><p>Designer ERP</p></div>
+ <div class="tagline">Design Work &amp; Payment Management</div>
+ <div class="contact">☎ 8619453848<br>Jalalipur, Sikandarpur, Ballia</div>
+</header>
+<main>
+ <h2>Dashboard</h2><p class="intro">Aaj aur is mahine ke design aur aapka dukaan ka hisaab</p>
+ <section class="stats">
+  <div class="stat"><small>आज के डिजाइन</small><strong id="todayCount">0</strong></div>
+  <div class="stat"><small>इस महीने के डिजाइन</small><strong id="monthCount">0</strong></div>
+  <div class="stat"><small>Total Amount</small><strong id="total">₹0</strong></div>
+  <div class="stat"><small>Pending Amount</small><strong id="pending">₹0</strong></div>
+ </section>
+ <div class="contentgrid">
+  <section class="quick">
+   <h3>⚡ जल्दी काम करें</h3>
+   <div class="quickgrid">
+    <button class="quicktile" onclick="openAdd()"><span class="ico">✚</span>नया डिजाइन जोड़ें<small>ग्राहक का काम दर्ज करें</small></button>
+    <button class="quicktile" onclick="openTake()"><span class="ico">▣</span>दुकान से पैसे लिए<small>एडवांस / निकासी दर्ज करें</small></button>
+    <button class="quicktile" onclick="document.getElementById('search').focus()"><span class="ico">⌕</span>डिजाइन खोजें<small>नाम या मोबाइल से पुराने डिजाइन देखें</small></button>
+    <button class="quicktile" onclick="document.getElementById('recent').scrollIntoView({behavior:'smooth'})"><span class="ico">▤</span>सभी डिजाइन<small>अब तक के सभी काम</small></button>
+    <button class="quicktile" onclick="document.getElementById('search').focus()"><span class="ico">♙</span>ग्राहक सूची<small>ग्राहक की हिस्ट्री खोजें</small></button>
+    <button class="quicktile" onclick="backup()"><span class="ico">▥</span>Backup डाउनलोड<small>अपना रिकॉर्ड सुरक्षित रखें</small></button>
+    <button class="quicktile" onclick="openCalculator()"><span class="ico">🧮</span>कैलकुलेटर<small>जोड़, घटाव, गुणा और भाग करें</small></button>
+   </div>
+  </section>
+  <section class="panel">
+   <h3>⌕ पुराने Customer के Design खोजें</h3>
+   <div class="searchrow"><input id="search" placeholder="ग्राहक का नाम या मोबाइल नंबर लिखें..." oninput="searchHistory()"><button class="btn" onclick="searchHistory()">खोजें</button></div>
+   <p class="hint">उदाहरण: PINTU SHARMA या 8619453848</p>
+   <div id="history" style="margin-top:12px"><div class="empty">Customer search yahan karein.</div></div>
+   <div style="border-top:1px solid var(--line);margin-top:18px;padding-top:15px">
+    <h3>◷ हाल के डिजाइन (Latest Orders)</h3><div id="recent"></div>
+   </div>
+   <div style="border-top:1px solid var(--line);margin-top:18px;padding-top:15px">
+    <h3>दुकान से लिए गए पैसे</h3><div id="takes"></div>
+   </div>
+  </section>
+ </div>
+</main>
+<div class="footer">☁ Google Drive Ready &nbsp; | &nbsp; Is HTML file ko Drive mein upload karke rakhein; chalane ke liye download karke Chrome mein kholein. &nbsp; | &nbsp; Data isi browser mein save hota hai — Backup zaroor lein.</div>
+<div class="modalback" id="backdrop"><div class="modal"><div class="modalhead"><h3 id="modalTitle"></h3><button class="close" onclick="closeModal()">✕</button></div><div id="modalContent"></div></div></div>
+<script>
+const KEY='pintu_simple_designer_hisab_v1';let db={};try{db=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}db.designs=Array.isArray(db.designs)?db.designs:[];db.takes=Array.isArray(db.takes)?db.takes:[];
+function today(){let d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function id(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}function money(n){return '₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2})}function sum(a){return a.reduce((s,x)=>s+Number(x.amount||0),0)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){alert('Browser storage full. Backup lein ya photo chhoti karein.')}render()}
+function table(items,edit){return `<div class="tablewrap"><table><thead><tr><th>Date</th><th>Customer</th><th>Design</th><th>Amount</th><th>Photo</th>${edit?'<th>Edit</th>':''}</tr></thead><tbody>${items.map(o=>`<tr><td>${esc(o.date)}</td><td>${esc(o.customer)}<br><span style="color:#8992a3">${esc(o.phone||'')}</span></td><td>${esc(o.title)}</td><td>${money(o.amount)}</td><td>${o.photo?`<button class="btn soft sm" onclick="downloadPhoto('${o.id}')">↓ Photo</button>`:'—'}</td>${edit?`<td><button class="btn soft sm" onclick="editDesign('${o.id}')">Edit</button></td>`:''}</tr>`).join('')}</tbody></table></div>`}
+function render(){let t=today(),m=t.slice(0,7),earned=sum(db.designs),taken=sum(db.takes);document.getElementById('todayCount').textContent=db.designs.filter(x=>x.date===t).length;document.getElementById('monthCount').textContent=db.designs.filter(x=>(x.date||'').slice(0,7)===m).length;document.getElementById('total').textContent=money(earned);document.getElementById('pending').textContent=money(earned-taken);
+let r=db.designs.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,7);document.getElementById('recent').innerHTML=r.length?table(r,false):'<div class="empty">Abhi koi design nahi hai.</div>';
+let ts=db.takes.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,7);document.getElementById('takes').innerHTML=ts.length?`<div class="tablewrap"><table><tr><th>Date</th><th>Amount</th><th>Mode</th><th>Note</th></tr>${ts.map(x=>`<tr><td>${esc(x.date)}</td><td>${money(x.amount)}</td><td>${esc(x.mode)}</td><td>${esc(x.note||'—')}</td></tr>`).join('')}</table></div>`:'<div class="empty">Abhi koi entry nahi hai.</div>'}
+function modal(title,content){document.getElementById('modalTitle').textContent=title;document.getElementById('modalContent').innerHTML=content;document.getElementById('backdrop').classList.add('show')}function closeModal(){document.getElementById('backdrop').classList.remove('show')}
+function openAdd(){modal('Naya Design Add Karein',`<form onsubmit="addDesigns(event)"><div class="formgrid"><div class="field"><label>Date</label><input name="date" type="date" value="${today()}" required></div><div class="field"><label>Customer Name *</label><input name="customer" required></div><div class="field full"><label>Mobile Number</label><input name="phone" type="tel"></div></div><div style="display:flex;justify-content:space-between;align-items:center;margin:15px 0 6px"><b>Design / Work</b><button type="button" class="btn soft sm" onclick="addWork()">＋ Ek Aur Design</button></div><div id="works"></div><div class="modalactions"><button type="button" class="btn gray" onclick="closeModal()">Cancel</button><button class="btn">Save Design</button></div></form>`);workNo=0;addWork()}
+let workNo=0;function addWork(){let root=document.getElementById('works');if(!root)return;let n=++workNo,el=document.createElement('div');el.className='work';el.innerHTML=`<div class="worktop"><span>Design ${n}</span>${n>1?'<button type="button" class="btn red sm" onclick="this.parentElement.parentElement.remove()">Remove</button>':''}</div><div class="formgrid"><div class="field"><label>Design Name *</label><input name="title" required placeholder="Banner, card, logo..."></div><div class="field"><label>Is Design ke Paise (₹) *</label><input name="amount" type="number" min="0" step=".01" required></div><div class="field full"><label>Details</label><textarea name="details" rows="2"></textarea></div><div class="field full"><label>Reference Photo (optional)</label><input name="photo" type="file" accept="image/*" onchange="preview(this)"><img class="preview" hidden></div></div>`;root.appendChild(el)}
+function preview(input){let img=input.parentElement.querySelector('img'),f=input.files[0];if(!f){img.hidden=true;return}let r=new FileReader();r.onload=()=>{img.src=r.result;img.hidden=false};r.readAsDataURL(f)}
+function photoData(file){return new Promise((ok,no)=>{if(!file){ok('');return}let r=new FileReader();r.onerror=no;r.onload=()=>{let im=new Image();im.onerror=no;im.onload=()=>{let s=Math.min(1,1000/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.width*s));c.height=Math.max(1,Math.round(im.height*s));c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.76))};im.src=r.result};r.readAsDataURL(file)})}
+async function addDesigns(e){e.preventDefault();let f=e.currentTarget,d=Object.fromEntries(new FormData(f).entries()),cards=[...document.querySelectorAll('#works .work')],fresh=[];try{for(let c of cards){let title=c.querySelector('[name=title]').value.trim(),amount=c.querySelector('[name=amount]').value;if(!title||amount===''){alert('Har design ka naam aur amount bharein.');return}fresh.push({id:id(),date:today(),customer:d.customer.trim(),phone:d.phone.trim(),title,amount:Number(amount),details:c.querySelector('[name=details]').value,photo:await photoData(c.querySelector('[name=photo]').files[0])})}db.designs.push(...fresh);closeModal();save()}catch(e){alert('Photo save nahi hua. Chhoti photo try karein.')}}
+function openTake(){modal('Dukaan Se Paise Liye',`<form onsubmit="addTake(event)"><div class="formgrid"><div class="field"><label>Date</label><input type="date" name="date" value="${today()}" required></div><div class="field"><label>Kitne Paise Liye? (₹)</label><input name="amount" type="number" min=".01" step=".01" required></div><div class="field"><label>Mode</label><input name="mode" value="Cash"></div><div class="field"><label>Kis liye? (optional)</label><input name="note"></div></div><div class="modalactions"><button type="button" class="btn gray" onclick="closeModal()">Cancel</button><button class="btn">Save</button></div></form>`)}
+function addTake(e){e.preventDefault();let d=Object.fromEntries(new FormData(e.currentTarget).entries());db.takes.push({id:id(),date:d.date,amount:Number(d.amount),mode:d.mode,note:d.note});closeModal();save()}
+function searchHistory(){let q=document.getElementById('search').value.trim().toLowerCase(),host=document.getElementById('history');if(!q){host.innerHTML='<div class="empty">Customer search yahan karein.</div>';return}let digits=q.replace(/\D/g,''),items=db.designs.filter(x=>(x.customer||'').toLowerCase().includes(q)||(digits&&String(x.phone||'').replace(/\D/g,'').includes(digits))).sort((a,b)=>(b.date||'').localeCompare(a.date||''));host.innerHTML=items.length?`<p class="hint">${items.length} design record mile</p>${table(items,true)}`:'<div class="empty">Koi record nahi mila.</div>'}
+function clearSearch(){document.getElementById('search').value='';searchHistory()}
+function editDesign(key){let o=db.designs.find(x=>x.id===key);if(!o)return;modal('Design Edit Karein',`<form onsubmit="saveEdit(event,'${o.id}')"><div class="formgrid"><div class="field"><label>Date</label><input name="date" type="date" value="${esc(o.date)}" required></div><div class="field"><label>Customer</label><input name="customer" value="${esc(o.customer)}" required></div><div class="field"><label>Mobile</label><input name="phone" value="${esc(o.phone||'')}"></div><div class="field"><label>Design Name</label><input name="title" value="${esc(o.title)}" required></div><div class="field"><label>Amount (₹)</label><input name="amount" type="number" min="0" step=".01" value="${Number(o.amount)}" required></div><div class="field full"><label>Details</label><textarea name="details">${esc(o.details||'')}</textarea></div><div class="field full"><label>Replace Photo (optional)</label><input type="file" name="photo" accept="image/*" onchange="preview(this)">${o.photo?`<img class="preview" src="${o.photo}">`:''}<img class="preview" hidden></div></div><div class="modalactions"><button type="button" class="btn gray" onclick="closeModal()">Cancel</button><button class="btn">Save Changes</button></div></form>`)}
+async function saveEdit(e,key){e.preventDefault();let o=db.designs.find(x=>x.id===key),f=e.currentTarget,d=Object.fromEntries(new FormData(f).entries());try{let file=f.querySelector('[name=photo]').files[0],photo=file?await photoData(file):o.photo;Object.assign(o,{date:d.date,customer:d.customer,phone:d.phone,title:d.title,amount:Number(d.amount),details:d.details,photo});closeModal();save();searchHistory()}catch(e){alert('Photo save nahi hua.')}}
+function downloadPhoto(key){let o=db.designs.find(x=>x.id===key);if(!o||!o.photo)return;let a=document.createElement('a');a.href=o.photo;a.download=(o.customer+'_'+o.title).replace(/[^a-z0-9-_]/gi,'_')+'.jpg';a.click()}
+function backup(){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.href=u;a.download='Pintu_Designer_Backup.json';a.click();URL.revokeObjectURL(u)}
+let calcExpression='0';
+function openCalculator(){
+ calcExpression='0';
+ modal('कैलकुलेटर',`
+ <div class="area-calc">
+  <h4>📐 Size के हिसाब से Price निकालें</h4>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0">
+   <b style="font-size:13px">हर साइज की अलग एंट्री करें</b>
+   <button type="button" class="btn soft sm" onclick="addSizeRow()">＋ Add Size</button>
+  </div>
+  <div id="sizeRows"></div>
+  <div class="grand-total"><span><b id="grandArea">कुल एरिया: 0 sq.ft.</b><br><small class="hint">सभी साइज की कुल कीमत</small></span><strong id="grandAmount">₹0</strong></div>
+ </div>
+ <h4 style="margin:0 0 8px">सामान्य कैलकुलेटर</h4>
+ <input id="calcDisplay" class="calc-display" value="0" readonly aria-label="Calculator display">
+ <div class="calc-grid">
+ <button class="calc-key clear" onclick="calcPress('C')">C</button><button class="calc-key" onclick="calcPress('⌫')">⌫</button><button class="calc-key op" onclick="calcPress('%')">%</button><button class="calc-key op" onclick="calcPress('/')">÷</button>
+ <button class="calc-key" onclick="calcPress('7')">7</button><button class="calc-key" onclick="calcPress('8')">8</button><button class="calc-key" onclick="calcPress('9')">9</button><button class="calc-key op" onclick="calcPress('*')">×</button>
+ <button class="calc-key" onclick="calcPress('4')">4</button><button class="calc-key" onclick="calcPress('5')">5</button><button class="calc-key" onclick="calcPress('6')">6</button><button class="calc-key op" onclick="calcPress('-')">−</button>
+ <button class="calc-key" onclick="calcPress('1')">1</button><button class="calc-key" onclick="calcPress('2')">2</button><button class="calc-key" onclick="calcPress('3')">3</button><button class="calc-key op" onclick="calcPress('+')">+</button>
+ <button class="calc-key" onclick="calcPress('00')">00</button><button class="calc-key" onclick="calcPress('0')">0</button><button class="calc-key" onclick="calcPress('.')">.</button><button class="calc-key equal" onclick="calcEquals()">=</button>
+ </div><p class="hint">हर Size की कीमत = लंबाई × चौड़ाई × रेट + डिजाइन चार्ज। नीचे सभी का Grand Total अपने आप जुड़ेगा।</p>`);
+ addSizeRow();
+}
+let sizeRowCount=0;
+function addSizeRow(){
+ const host=document.getElementById('sizeRows');if(!host)return;
+ const n=++sizeRowCount,row=document.createElement('div');
+ row.className='size-row';row.dataset.row=n;
+ row.innerHTML=`<div><label>लंबाई (Feet)</label><input type="number" min="0" step="any" placeholder="जैसे 2" oninput="calculateAllSizes()"></div>
+ <div><label>चौड़ाई (Feet)</label><input type="number" min="0" step="any" placeholder="जैसे 4" oninput="calculateAllSizes()"></div>
+ <div><label>रेट (₹/sq.ft.)</label><input type="number" min="0" step="any" placeholder="रेट" oninput="calculateAllSizes()"></div>
+ <div><label>डिजाइन पैसा (₹)</label><input type="number" min="0" step="any" value="0" oninput="calculateAllSizes()"></div>
+ <div><label>कुल</label><div class="row-total">₹0</div><button type="button" class="remove-row" title="यह Size हटाएं" onclick="this.closest('.size-row').remove();calculateAllSizes()">✕</button></div>`;
+ host.appendChild(row);calculateAllSizes();
+}
+function calculateAllSizes(){
+ const rows=[...document.querySelectorAll('#sizeRows .size-row')];
+ let grand=0,totalArea=0;
+ const fmt=n=>Number(n.toFixed(2)).toLocaleString('en-IN',{maximumFractionDigits:2});
+ rows.forEach(row=>{
+  const fields=row.querySelectorAll('input');
+  const l=Number(fields[0].value||0),w=Number(fields[1].value||0),rate=Number(fields[2].value||0),fee=Number(fields[3].value||0);
+  const area=l*w,amount=area*rate+fee;
+  totalArea+=area;grand+=amount;
+  row.querySelector('.row-total').textContent='₹'+fmt(amount);
+ });
+ const areaBox=document.getElementById('grandArea'),amountBox=document.getElementById('grandAmount');
+ if(areaBox)areaBox.textContent='कुल एरिया: '+fmt(totalArea)+' sq.ft.';
+ if(amountBox)amountBox.textContent='₹'+fmt(grand);
+}
+function calcPress(v){
+ if(v==='C')calcExpression='0';
+ else if(v==='⌫')calcExpression=calcExpression.length>1?calcExpression.slice(0,-1):'0';
+ else if(v==='%'){try{const n=calcEvaluate(calcExpression);calcExpression=String(n/100)}catch(e){calcExpression='0'}}
+ else if('+-*/'.includes(v)){
+  if(/[+\-*/.]$/.test(calcExpression))calcExpression=calcExpression.slice(0,-1)+v;
+  else calcExpression+=v;
+ }else if(v==='.'){
+  const part=calcExpression.split(/[+\-*/]/).pop();if(!part.includes('.'))calcExpression+='.';
+ }else calcExpression=calcExpression==='0'?v:calcExpression+v;
+ const d=document.getElementById('calcDisplay');if(d)d.value=calcExpression.replace(/\*/g,'×').replace(/\//g,'÷');
+}
+function calcEvaluate(expr){
+ let s=expr.replace(/\s/g,'');let pos=0;
+ function factor(){if(s[pos]==='+'){pos++;return factor()}if(s[pos]==='-'){pos++;return -factor()}if(s[pos]==='('){pos++;let v=expression();if(s[pos]!==')')throw Error('bracket');pos++;return v}let start=pos;while(pos<s.length&&(/[0-9.]/.test(s[pos])))pos++;if(start===pos)throw Error('number');let v=Number(s.slice(start,pos));if(!Number.isFinite(v))throw Error('number');return v}
+ function term(){let v=factor();while(s[pos]==='*'||s[pos]==='/'){let op=s[pos++],r=factor();v=op==='*'?v*r:v/r}return v}
+ function expression(){let v=term();while(s[pos]==='+'||s[pos]==='-'){let op=s[pos++],r=term();v=op==='+'?v+r:v-r}return v}
+ let result=expression();if(pos!==s.length||!Number.isFinite(result))throw Error('invalid');return result;
+}
+function calcEquals(){try{calcExpression=String(Number(calcEvaluate(calcExpression).toFixed(8)));let d=document.getElementById('calcDisplay');if(d)d.value=calcExpression}catch(e){let d=document.getElementById('calcDisplay');if(d)d.value='Error';calcExpression='0'}}
+render();
+</script></body></html>
